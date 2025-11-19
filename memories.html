@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cerita Kenangan - Keluarga Firdaus</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-home"></i>
+                    <h1>Keluarga Firdaus</h1>
+                </div>
+                <nav>
+                    <button class="hamburger" id="hamburger">☰</button>
+                    <ul>
+                        <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                        <li><a href="gallery.html"><i class="fas fa-images"></i> Gallery</a></li>
+                        <li><a href="memories.html" class="active"><i class="fas fa-book"></i> Cerita Kenangan</a></li>
+                        <li><a href="members.html"><i class="fas fa-users"></i> Anggota Keluarga</a></li>
+                        <li><a href="birthdays.html"><i class="fas fa-birthday-cake"></i> Ulang Tahun</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h2>Cerita Kenangan Keluarga</h2>
+            <p>Bagikan dan baca momen-momen berharga dalam keluarga kami</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="container">
+        <!-- Add Memory Form -->
+        <section class="add-memory-section">
+            <div class="section-header">
+                <h2>Tambah Cerita Kenangan Baru</h2>
+                <p>Bagikan momen spesial Anda dengan keluarga</p>
+            </div>
+            
+            <form id="memoryForm" class="memory-form">
+                <div class="form-group">
+                    <label for="memoryTitle">Judul Cerita</label>
+                    <input type="text" id="memoryTitle" placeholder="Contoh: Liburan ke Bali 2023" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="memoryAuthor">Penulis</label>
+                    <select id="memoryAuthor" required>
+                        <option value="">Pilih anggota keluarga</option>
+                        <option value="Ayah">Ayah</option>
+                        <option value="Ibu">Ibu</option>
+                        <option value="Syafa">Syafa</option>
+                        <option value="Qahtan">Qahtan</option>
+                        <option value="Zain">Zain</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="memoryDate">Tanggal Kejadian</label>
+                    <input type="date" id="memoryDate" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="memoryContent">Cerita Kenangan</label>
+                    <textarea id="memoryContent" placeholder="Tuliskan cerita kenangan Anda di sini..." rows="6" required></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label for="memoryImage">Foto (opsional)</label>
+                    <input type="file" id="memoryImage" accept="image/*">
+                </div>
+                
+                <button type="submit" class="btn btn-primary">
+                    <i class="fas fa-plus"></i> Tambah Cerita
+                </button>
+            </form>
+        </section>
+
+        <!-- Memories List -->
+        <section class="memories-section">
+            <div class="section-header">
+                <h2>Cerita Kenangan Keluarga</h2>
+                <p>Kumpulan momen berharga yang telah dibagikan</p>
+            </div>
+            
+            <div class="memories-list" id="memoriesList">
+                <!-- Memories will be loaded here by JavaScript -->
+                
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Keluarga Firdaus</h3>
+                    <p>Website keluarga kami untuk berbagi kenangan dan momen berharga bersama.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Menu Cepat</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="memories.html">Cerita Kenangan</a></li>
+                        <li><a href="members.html">Anggota Keluarga</a></li>
+                        <li><a href="birthdays.html">Ulang Tahun</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Kontak</h3>
+                    <p><i class="fas fa-envelope"></i> email.keluarga@example.com</p>
+                    <p><i class="fas fa-phone"></i> +62 857-1682-6379</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Keluarga Firdaus. Semua hak cipta dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

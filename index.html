@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keluarga Firdaus - Website Keluarga Kami</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-home"></i>
+                    <h1>Keluarga Firdaus</h1>
+                </div>
+                <nav>
+                    <button class="hamburger" id="hamburger">☰</button>
+                    <ul>
+                        <li><a href="index.html" class="active"><i class="fas fa-home"></i> Home</a></li>
+                        <li><a href="gallery.html"><i class="fas fa-images"></i> Gallery</a></li>
+                        <li><a href="memories.html"><i class="fas fa-book"></i> Cerita Kenangan</a></li>
+                        <li><a href="members.html"><i class="fas fa-users"></i> Anggota Keluarga</a></li>
+                        <li><a href="birthdays.html"><i class="fas fa-birthday-cake"></i> Ulang Tahun</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h2>Website Firdaus Family</h2>
+            <p>Tempat berbagi kenangan, foto, dan momen berharga bersama samaaa</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="container">
+        <!-- Featured Section -->
+        <section class="featured-section">
+            <div class="section-header">
+                <h2>Keluarga Kami</h2>
+                <p>Ikatan yang kuat, penuh cinta dan kebahagiaan</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-images"></i>
+                    </div>
+                    <h3>Gallery Foto</h3>
+                    <p>Kumpulan momen berharga dan kenangan indah keluarga kami</p>
+                    <a href="gallery.html" class="btn">Lihat Gallery</a>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3>Cerita Kenangan</h3>
+                    <p>Bagikan dan baca cerita-cerita spesial dari setiap anggota keluarga</p>
+                    <a href="memories.html" class="btn">Baca Cerita</a>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Anggota Keluarga</h3>
+                    <p>Kenali lebih dekat setiap anggota keluarga kami</p>
+                    <a href="members.html" class="btn">Lihat Profil</a>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-birthday-cake"></i>
+                    </div>
+                    <h3>Ulang Tahun</h3>
+                    <p>Hitungan mundur menuju hari spesial setiap anggota keluarga</p>
+                    <a href="birthdays.html" class="btn">Lihat Countdown</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Recent Memories Preview -->
+        <section class="preview-section">
+            <div class="section-header">
+                <h2>Cerita Terbaru</h2>
+                <p>Kenangan yang baru saja dibagikan</p>
+            </div>
+            <div class="memories-preview" id="recentMemories">
+                <!-- Recent memories will be loaded here by JavaScript -->
+            </div>
+        </section>
+
+        <!-- Birthday Countdown Preview -->
+        <section class="preview-section">
+            <div class="section-header">
+                <h2>Ulang Tahun Mendatang</h2>
+                <p>Persiapan untuk hari spesial</p>
+            </div>
+            <div class="birthday-preview" id="birthdayPreview">
+                <!-- Birthday countdown will be loaded here by JavaScript -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Keluarga Firdaus</h3>
+                    <p>Website keluarga kami untuk berbagi kenangan dan momen berharga bersama.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Menu Cepat</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="memories.html">Cerita Kenangan</a></li>
+                        <li><a href="members.html">Anggota Keluarga</a></li>
+                        <li><a href="birthdays.html">Ulang Tahun</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Kontak</h3>
+                    <p><i class="fas fa-envelope"></i> email.keluarga@example.com</p>
+                    <p><i class="fas fa-phone"></i> +62 857-1682-6379</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Keluarga Firdaus. Semua hak cipta dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

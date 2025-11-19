@@ -1,0 +1,18 @@
+website-keluarga/
+│
+├── index.html              # Halaman utama
+├── gallery.html            # Halaman gallery
+├── memories.html           # Halaman cerita kenangan
+├── members.html            # Halaman anggota keluarga
+├── birthdays.html          # Halaman ulang tahun
+│
+├── css/
+│   └── style.css           # Semua styling
+│
+├── js/
+│   └── script.js           # Semua JavaScript
+│
+└── images/                 # Folder untuk semua foto
+    ├── gallery/            # Foto untuk gallery
+    ├── members/            # Foto profil anggota
+    └── family-photo.jpg    # Foto keluarga utama

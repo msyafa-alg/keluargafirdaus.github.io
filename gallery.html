@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Keluarga Firdaus</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-home"></i>
+                    <h1>Keluarga Firdaus</h1>
+                </div>
+                <nav>
+                    <button class="hamburger" id="hamburger">☰</button>
+                    <ul>
+                        <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                        <li><a href="gallery.html" class="active"><i class="fas fa-images"></i> Gallery</a></li>
+                        <li><a href="memories.html"><i class="fas fa-book"></i> Cerita Kenangan</a></li>
+                        <li><a href="members.html"><i class="fas fa-users"></i> Anggota Keluarga</a></li>
+                        <li><a href="birthdays.html"><i class="fas fa-birthday-cake"></i> Ulang Tahun</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h2>Gallery Keluarga</h2>
+            <p>Kumpulan momen berharga dan kenangan indah kami</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="container">
+        <!-- Gallery Filter -->
+        <div class="gallery-filter">
+            <button class="filter-btn active" data-filter="all">Semua</button>
+            <button class="filter-btn" data-filter="liburan">Liburan</button>
+            <button class="filter-btn" data-filter="ulangtahun">Ulang Tahun</button>
+            <button class="filter-btn" data-filter="sehari-hari">Sehari-hari</button>
+            <button class="filter-btn" data-filter="kumpul-keluarga">Kumpul Keluarga</button>
+        </div>
+
+        <!-- Gallery Grid -->
+        <div class="gallery-grid">
+            
+            <div class="gallery-item" data-category="kumpul-keluarga">
+                <img src="https://files.catbox.moe/hwqown.jpg" alt="Kumpul Keluarga">
+                <div class="gallery-overlay">
+                    <h3>Reuni Keluarga</h3>
+                    <p>Lebaran Idul Fitri 1446 H</p>
+                </div>
+            </div>
+            
+            <div class="gallery-item" data-category="kumpul-keluarga">
+                <img src="https://files.catbox.moe/efxnoj.jpg" alt="Kumpul Keluarga">
+                <div class="gallery-overlay">
+                    <h3>Reuni Keluarga</h3>
+                    <p>Lebaran Idul Fitri 1446 H</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="sehari-hari">
+                <img src="https://files.catbox.moe/rnglc1.jpg" alt="Belajar Bersama">
+                <div class="gallery-overlay">
+                    <h3>Kaka Mondok</h3>
+                    <p>Kenangan Mondok</p>
+                </div>
+            </div>
+            
+            <div class="gallery-item" data-category="kumpul-keluarga">
+                <img src="https://files.catbox.moe/31evcc.jpg" alt="Acara Keluarga">
+                <div class="gallery-overlay">
+                    <h3>Acara Keluarga Besar</h3>
+                    <p>Perayaan Tahun Baru</p>
+                </div>
+            </div>
+            
+            
+            
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Keluarga Firdaus</h3>
+                    <p>Website keluarga kami untuk berbagi kenangan dan momen berharga bersama.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Menu Cepat</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="memories.html">Cerita Kenangan</a></li>
+                        <li><a href="members.html">Anggota Keluarga</a></li>
+                        <li><a href="birthdays.html">Ulang Tahun</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Kontak</h3>
+                    <p><i class="fas fa-envelope"></i> email.keluarga@example.com</p>
+                    <p><i class="fas fa-phone"></i> +62 857-1682-6379</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Keluarga Firdaus. Semua hak cipta dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
